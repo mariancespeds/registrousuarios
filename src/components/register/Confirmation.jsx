@@ -37,7 +37,7 @@ const Confirmation = () => {
         {/* Botón Anterior */}
         <button
           type="button" 
-          onClick={() => navigate('/register/contact')} // Vuelve al paso anterior
+          onClick={() => navigate('/register/ContactInfo')} // Vuelve al paso anterior
           style={{ marginRight: '10px' }} 
         >
           Anterior 

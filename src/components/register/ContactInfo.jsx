@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom'; 
 
 const ContactInfo = () => { 
-  const navigate = useNavigate(); [cite_start]
+  const navigate = useNavigate(); 
   const [formData, setFormData] = useState({
     email: "", 
     phone: "", 

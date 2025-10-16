@@ -19,13 +19,13 @@ const PersonalInfo = () => {
   };
 
   const handleSubmit = (e) => { 
-    e.preventDefault(); [cite_start]
+    e.preventDefault(); 
     // Guardar en localStorage para persistir entre pasos
     localStorage.setItem('registrationData', JSON.stringify({ 
     ...JSON.parse(localStorage.getItem('registrationData') || '{}'), 
     ...formData 
     }));
-    navigate('/register/contact'); [cite_start]
+    navigate('/register/contact');
   };
 
   return (
